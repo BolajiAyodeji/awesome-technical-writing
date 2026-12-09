@@ -166,7 +166,6 @@
 * [MacMD Viewer](https://macmdviewer.com) - Native macOS Markdown viewer with Mermaid diagram rendering, QuickLook extension, and syntax highlighting for 190+ languages.
 * [Easy Markdown Editor](https://easymarkdowneditor.com) - Free online Markdown editor with live preview, Mermaid diagrams, and HTML export. No signup; documents stay in the browser.
 
-
 </details>
 
 <details>
