@@ -49,6 +49,7 @@
 * [LinkedIn Technical Writing Community](https://linkedin.com/groups/13705342)
 * [Society for Technical Communication](https://stc.org)
 * [The Manuscript Academy](https://manuscriptacademy.com)
+- [ChinaAbroadGuide](https://chinaabroadguide.com/) - Long-form English-language practical guides and documentation for travelers and expats in China.
 
 
 ## Style Guides
