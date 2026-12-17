@@ -164,6 +164,7 @@
 * [Patina](https://github.com/devswha/patina) - Audits and rewrites AI-sounding technical writing while preserving meaning, claims, numbers, polarity, and causation.
 * [Excel to Markdown](https://exceltomd.com/excel-to-markdown) - Convert Excel, CSV, or pasted tables into Markdown locally in the browser.
 * [MacMD Viewer](https://macmdviewer.com) - Native macOS Markdown viewer with Mermaid diagram rendering, QuickLook extension, and syntax highlighting for 190+ languages.
+* [BookTemplatesPro](https://www.booktemplatespro.com/) - Downloadable LaTeX book templates with coordinated interiors and covers for independent authors; sample PDFs to inspect before buying, from $29, requires a local LaTeX setup or compatible online editor.
 
 </details>
 
