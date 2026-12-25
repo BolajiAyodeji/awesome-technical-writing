@@ -164,6 +164,7 @@
 * [Patina](https://github.com/devswha/patina) - Audits and rewrites AI-sounding technical writing while preserving meaning, claims, numbers, polarity, and causation.
 * [Excel to Markdown](https://exceltomd.com/excel-to-markdown) - Convert Excel, CSV, or pasted tables into Markdown locally in the browser.
 * [MacMD Viewer](https://macmdviewer.com) - Native macOS Markdown viewer with Mermaid diagram rendering, QuickLook extension, and syntax highlighting for 190+ languages.
+* [md2nativedocx](https://md2nativedocx.com) - Free, open source converter from Markdown to Word and back, with Mermaid and PlantUML diagrams as editable Word shapes. Runs locally in the browser, in VS Code or on the command line.
 
 </details>
 
