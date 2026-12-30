@@ -200,6 +200,7 @@
 * [GitLab Technical Writing Fundamentals](https://about.gitlab.com/handbook/product/ux/technical-writing/fundamentals)
 * [AutoHotkey scripts for writing technical documentation](https://www.indoition.com/en/products/autohotkey-scripts-for-technical-documentation.htm)
 * [A Comprehensive Guide to Technical Writing](https://www.adoc-studio.app/blog/technical-writing-guide)
+* [What Technical Writers Actually Do at Startups](https://depot.dev/blog/what-technical-writers-do-at-startups)
 
 </details>
 
