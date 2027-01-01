@@ -49,6 +49,7 @@
 * [LinkedIn Technical Writing Community](https://linkedin.com/groups/13705342)
 * [Society for Technical Communication](https://stc.org)
 * [The Manuscript Academy](https://manuscriptacademy.com)
+* [Substack PDF Downloader](https://neocortexai.in/substack-pdf-downloader) - Chrome extension to export any Substack post or technical newsletter to clean PDF, Markdown, or JSON locally.
 
 
 ## Style Guides
